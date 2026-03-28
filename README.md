@@ -2,6 +2,10 @@
 
 Zero-shot violence detection in still images using OpenAI CLIP, with a lightweight Gradio interface for interactive testing and a script for dataset-level evaluation.
 
+## Demo Preview
+
+![Violence Detection Demo](demo.png)
+
 ## Table of Contents
 
 1. [Project Summary](#project-summary)
